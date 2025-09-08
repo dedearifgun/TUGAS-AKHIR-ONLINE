@@ -7,7 +7,7 @@
 
 /* Container tengah */
 .container {
-  width: 90%;
+  width: 30%;
   max-width: 1000px;
   margin: 50px auto;
   border: 1px solid #ccc;
@@ -76,7 +76,7 @@ nav a {
 .tengah {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  gap: 12%;
   padding: 20px 40px;
   justify-items: center;
   align-items: center;
@@ -84,7 +84,7 @@ nav a {
 }
 
 .tengah .box {
-  width: 100%;
+  width: 150%;
   display: flex;
   justify-content: center;
 }
