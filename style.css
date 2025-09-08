@@ -1,0 +1,138 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container tengah */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+  border: 1px solid #ccc;
+  background-color: white;
+  font-family: sans-serif;
+}
+
+/* Header biru */
+header {
+  background-color: #7c8ca9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.logo {
+  font-weight: bold;
+  color: #ffdb4d;
+  font-size: 18px;
+  font-family: 'Arial Black', sans-serif;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+/* Bagian atas (cream) */
+.intro-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 250px;
+  padding: 20px;
+  background-color: #f5f1e9;
+}
+
+.intro-foto img {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  display: flex;
+  align-items: flex-end;
+}
+
+.intro-text {
+  max-width: 400px;
+  color: #333;
+}
+
+.intro-text h1 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.intro-text p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Bagian tengah 4 kolom */
+.tengah {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px 40px;
+  justify-items: center;
+  align-items: center;
+  background-color: #fff;
+}
+
+.tengah .box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.tengah img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Bawah biru muda */
+.bawah {
+  background-color: #bdd6f2;
+  padding: 40px 0;
+}
+
+.about {
+  width: 80%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #e4f0fb;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.bawah1 {
+  background-color: #7c8ca9;
+  height: 20px;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .tengah {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+
+  .intro-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
